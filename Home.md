@@ -9,3 +9,4 @@ The vision for this project is to create a portal by which one can view other we
 
 Beneath here there will be steps and parts, between which we will devide our works, test, texts, evalutations necessities, and or whatever we find appropriate.
 
+[Pre-Evaluation / Risk assessment](https://github.com/Ostronskivling/TheAccessibilityProject/wiki/Pre-Evaluation-Risk-assessment)
